@@ -1,4 +1,4 @@
-# Night of Jazz - Congratulations
+## Night of Jazz - Congratulations
 
 Congratulations to the SHS Jazz band for their performance during the Night of Jazz on Friday night.
 
